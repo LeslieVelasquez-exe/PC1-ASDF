@@ -6,6 +6,9 @@ public class Pc1LPVT {
         System.out.println("en crear");
         System.out.println("un repositorio");
         System.out.println("usando GIT");
+        System.out.println("por medio de");
+        System.out.println("la consola de");
+        System.out.println("gitbash");
     }
     
 }
